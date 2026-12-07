@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_registrar"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="@string/action_registrar"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_financiamiento"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/action_financiamiento"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_settings"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="@string/action_settings"
+        app:showAsAction="never" />
+
+</menu>

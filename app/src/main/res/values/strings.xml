@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vente Tu Inmueble</string>
+
+    <!-- Menú -->
+    <string name="action_registrar">Registrar</string>
+    <string name="action_settings">Ajustes</string>
+
+    <!-- Títulos de pantallas -->
+    <string name="title_iniciar_sesion">Iniciar sesión</string>
+    <string name="title_registro">Crear cuenta</string>
+    <string name="title_detalle_inmueble">Detalle del inmueble</string>
+    <string name="title_publicar_inmueble">Publicar inmueble</string>
+    <string name="title_editar_inmueble">Editar inmueble</string>
+
+    <!-- Campos de formularios -->
+    <string name="hint_titulo">Título</string>
+    <string name="hint_precio">Precio (Bs.)</string>
+    <string name="hint_ubicacion">Ubicación</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="hint_nombre">Nombre completo</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="label_descripcion">Descripción</string>
+    <string name="formato_brujula">Brújula: %1$s (%2$.0f°)</string>
+    <string name="msg_sensor_esperando">Leyendo la brújula...</string>
+    <string name="msg_sensor_no_disponible">La brújula no está disponible en este dispositivo</string>
+    <string name="msg_mapa_no_disponible">No se encontró una aplicación de mapas</string>
+    <string name="btn_ver_mapa">Ver ubicación en el mapa</string>
+
+    <string-array name="puntos_cardinales">
+        <item>Norte</item>
+        <item>Noreste</item>
+        <item>Este</item>
+        <item>Sureste</item>
+        <item>Sur</item>
+        <item>Suroeste</item>
+        <item>Oeste</item>
+        <item>Noroeste</item>
+    </string-array>
+
+    <!-- Botones y enlaces -->
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_editar">Editar</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_registrar">Registrarme</string>
+    <string name="btn_iniciar_sesion">Iniciar sesión</string>
+    <string name="link_crear_cuenta">¿No tienes cuenta? Regístrate</string>
+    <string name="link_ya_tengo_cuenta">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="desc_agregar_inmueble">Agregar inmueble</string>
+
+    <!-- Mensajes -->
+    <string name="msg_sin_inmuebles">Aún no hay inmuebles publicados</string>
+    <string name="msg_campos_vacios">Completa todos los campos</string>
+    <string name="msg_precio_invalido">Ingresa un precio válido mayor que cero</string>
+    <string name="msg_guardar_inmueble_error">No se pudo guardar el inmueble</string>
+    <string name="msg_inmueble_creado">Inmueble publicado correctamente</string>
+    <string name="msg_inmueble_actualizado">Inmueble actualizado correctamente</string>
+    <string name="msg_inmueble_eliminado">Inmueble eliminado</string>
+    <string name="msg_inmueble_no_encontrado">No se encontró el inmueble</string>
+    <string name="titulo_confirmar_eliminacion">Eliminar inmueble</string>
+    <string name="msg_confirmar_eliminacion">¿Seguro que deseas eliminar este inmueble? Esta acción no se puede deshacer.</string>
+    <string name="msg_email_invalido">Ingresa un correo electrónico válido</string>
+    <string name="msg_password_corta">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="msg_registro_exitoso">Registro exitoso, ahora inicia sesión</string>
+    <string name="msg_no_hay_usuario">No hay ninguna cuenta registrada, regístrate primero</string>
+    <string name="msg_credenciales_invalidas">Correo o contraseña incorrectos</string>
+    <string name="msg_ajustes_pendiente">Sección de ajustes en construcción</string>
+
+    <!-- Formato -->
+    <string name="formato_precio">Bs. %.2f</string>
+
+    <!-- Módulo de financiamiento (préstamos) -->
+    <string name="sistema_de_prestamos">Financiamiento de Inmuebles</string>
+    <string name="clientes">Clientes</string>
+    <string name="tipos_de_prestamo">Tipos de Préstamo</string>
+    <string name="prestamos">Préstamos</string>
+    <string name="cuotas">Cuotas</string>
+    <string name="pagos">Pagos</string>
+    <string name="nombre">Nombre</string>
+    <string name="ej_juan">Ej: Juan</string>
+    <string name="apellido">Apellido</string>
+    <string name="ej_perez">Ej: Pérez</string>
+    <string name="cedula_de_identidad">Cédula de Identidad (CI)</string>
+    <string name="ej_1234567">Ej: 1234567</string>
+    <string name="email">Correo Electrónico</string>
+    <string name="ej_correo">Ej: correo@gmail.com</string>
+    <string name="telefono">Teléfono</string>
+    <string name="ej_70000000">Ej: 70000000</string>
+    <string name="direccion">Dirección</string>
+    <string name="ej_direccion">Ej: Av. Cristo Redentor #123</string>
+    <string name="guardar_cliente">Guardar Cliente</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="volver">Volver</string>
+    <string name="registro_de_cliente">Registro de Cliente</string>
+    <string name="registro_de_tipo_prestamo">Registro de Tipo de Préstamo</string>
+    <string name="ej_credito_personal">Ej: Crédito Personal</string>
+    <string name="interes_porcentaje">Interés (%)</string>
+    <string name="ej_5_5">Ej: 5.5</string>
+    <string name="plazo_en_meses">Plazo (meses)</string>
+    <string name="ej_12">Ej: 12</string>
+    <string name="descripcion">Descripción</string>
+    <string name="ej_descripcion">Ej: Préstamo para gastos personales</string>
+    <string name="guardar">Guardar</string>
+    <string name="registro_de_prestamo">Registro de Préstamo</string>
+    <string name="cliente">Cliente</string>
+    <string name="tipo_de_prestamo">Tipo de Préstamo</string>
+    <string name="monto">Monto</string>
+    <string name="ej_1000">Ej: 1000</string>
+    <string name="fecha">Fecha</string>
+    <string name="ej_fecha">Ej: 2026-09-19</string>
+    <string name="estado">Estado</string>
+    <string name="registro_de_cuota">Registro de Cuota</string>
+    <string name="prestamo">Préstamo</string>
+    <string name="numero_de_cuota">Número de Cuota</string>
+    <string name="ej_1">Ej: 1</string>
+    <string name="vencimiento">Fecha de Vencimiento</string>
+    <string name="ej_100">Ej: 100</string>
+    <string name="saldo">Saldo</string>
+    <string name="registro_de_pago">Registro de Pago</string>
+    <string name="cuota">Cuota</string>
+    <string name="metodo_de_pago">Método de Pago</string>
+    <string name="nuevo_registro">Nuevo registro</string>
+    <string name="action_financiamiento">Financiamiento</string>
+    <string name="btn_financiar">Financiar este inmueble</string>
+    <string name="sin_inmueble">Sin inmueble (préstamo general)</string>
+    <string name="inmueble">Inmueble</string>
+</resources>

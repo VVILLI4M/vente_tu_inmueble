@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/inicioSesionFragment">
+
+    <fragment
+        android:id="@+id/inicioSesionFragment"
+        android:name="com.example.vente_tu_inmueble.InicioSesionFragment"
+        android:label="@string/title_iniciar_sesion"
+        tools:layout="@layout/fragment_login">
+
+        <action
+            android:id="@+id/action_inicioSesionFragment_to_inicioFragment"
+            app:destination="@id/inicioFragment"
+            app:popUpTo="@id/inicioSesionFragment"
+            app:popUpToInclusive="true" />
+
+        <action
+            android:id="@+id/action_inicioSesionFragment_to_registroFragment"
+            app:destination="@id/registroFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/registroFragment"
+        android:name="com.example.vente_tu_inmueble.RegistroFragment"
+        android:label="@string/title_registro"
+        tools:layout="@layout/fragment_registro">
+
+        <action
+            android:id="@+id/action_registroFragment_to_inicioSesionFragment"
+            app:destination="@id/inicioSesionFragment"
+            app:popUpTo="@id/registroFragment"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/inicioFragment"
+        android:name="com.example.vente_tu_inmueble.InicioFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_inicio">
+
+        <action
+            android:id="@+id/action_inicioFragment_to_detalleInmuebleFragment"
+            app:destination="@id/detalleInmuebleFragment" />
+
+        <action
+            android:id="@+id/action_inicioFragment_to_agregarInmuebleFragment"
+            app:destination="@id/agregarInmuebleFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/detalleInmuebleFragment"
+        android:name="com.example.vente_tu_inmueble.DetalleInmuebleFragment"
+        android:label="@string/title_detalle_inmueble"
+        tools:layout="@layout/fragment_detalle">
+
+        <action
+            android:id="@+id/action_detalleInmuebleFragment_to_agregarInmuebleFragment"
+            app:destination="@id/agregarInmuebleFragment" />
+
+        <action
+            android:id="@+id/action_detalleInmuebleFragment_to_inicioFragment"
+            app:destination="@id/inicioFragment"
+            app:popUpTo="@id/inicioFragment"
+            app:popUpToInclusive="false" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/agregarInmuebleFragment"
+        android:name="com.example.vente_tu_inmueble.AgregarInmuebleFragment"
+        android:label="@string/title_publicar_inmueble"
+        tools:layout="@layout/fragment_agregar">
+
+        <action
+            android:id="@+id/action_agregarInmuebleFragment_to_inicioFragment"
+            app:destination="@id/inicioFragment"
+            app:popUpTo="@id/inicioFragment"
+            app:popUpToInclusive="false" />
+
+    </fragment>
+
+</navigation>
